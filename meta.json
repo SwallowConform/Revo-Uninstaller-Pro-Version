@@ -1,0 +1,23 @@
+{
+  "repo": "revouninstaller-pro-for-windows",
+  "product": "Revo Uninstaller",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://unaflore.co/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "revo-uninstaller",
+    "revo-uninstaller-pro",
+    "program-removal",
+    "registry-cleanup",
+    "leftover-files",
+    "system-cleanup",
+    "windows-utility"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Revo Uninstaller Pro Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
